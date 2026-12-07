@@ -17,15 +17,15 @@ cxx_compiler:
 cxx_compiler_version:
 - '22'
 hdf5:
-- 1.14.6
+- '2'
 libblas:
 - 3.9.* *netlib
 libboost_devel:
-- '1.88'
+- '1.90'
 liblapack:
 - 3.9.* *netlib
 macos_machine:
-- x86_64-apple-darwin13.4.0
+- arm64-apple-darwin20.0.0
 mpi:
 - openmpi
 mpich:
@@ -39,9 +39,9 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 python:
-- 3.15.* *_cp315
+- 3.14.* *_cp314
 target_platform:
-- osx-64
+- osx-arm64
 zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
